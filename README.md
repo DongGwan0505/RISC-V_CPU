@@ -6,6 +6,7 @@
 ---
 
 ## 🏗 프로젝트 구조
+<img width="1747" height="1300" alt="image" src="https://github.com/user-attachments/assets/36e807d9-9122-4627-b453-dcac0c2aff7f" />
 
 RX32I_TOP.sv // Top module (CPU + Memory 연결)
 RV32I_Core.sv // CPU Core (Control + Datapath)
