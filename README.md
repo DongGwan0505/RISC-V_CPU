@@ -8,21 +8,18 @@
 ## 🏗 프로젝트 구조
 <img width="1747" height="1300" alt="image" src="https://github.com/user-attachments/assets/36e807d9-9122-4627-b453-dcac0c2aff7f" />
 
-RX32I_TOP.sv // Top module (CPU + Memory 연결)
-RV32I_Core.sv // CPU Core (Control + Datapath)
-instr_mem.sv // Instruction Memory (ROM)
-data_mem.sv // Data Memory (RAM)
-control_unit.sv // 명령어 해석 및 제어 신호 생성
-datapath.sv // 데이터 경로 (ALU, Register File, PC, Mux 등)
-program_counter.sv // PC 레지스터
-register_file.sv // 32개 레지스터 파일
-ALU.sv // 산술/논리 연산 + Branch 판정
-extend.sv // Immediate 값 확장
-mux_2x1.sv / mux_5x1.sv // MUX 유닛
-pc_adder.sv // PC + 4, PC + imm 계산
-
-markdown
-코드 복사
+- RX32I_TOP.sv // Top module (CPU + Memory 연결)
+- RV32I_Core.sv // CPU Core (Control + Datapath)
+- instr_mem.sv // Instruction Memory (ROM)
+- data_mem.sv // Data Memory (RAM)
+- control_unit.sv // 명령어 해석 및 제어 신호 생성
+- datapath.sv // 데이터 경로 (ALU, Register File, PC, Mux 등)
+- program_counter.sv // PC 레지스터
+- register_file.sv // 32개 레지스터 파일
+- ALU.sv // 산술/논리 연산 + Branch 판정
+- extend.sv // Immediate 값 확장
+- mux_2x1.sv / mux_5x1.sv // MUX 유닛
+- pc_adder.sv // PC + 4, PC + imm 계산
 
 ---
 
